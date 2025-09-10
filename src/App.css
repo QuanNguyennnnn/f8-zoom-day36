@@ -1,0 +1,13 @@
+:root {
+    --page-bg: #eef2ff;
+    --card-bg: #ffffff;
+    --muted: #94a3b8;
+    --shadow: 0 28px 60px rgba(17, 24, 39, 0.15);
+    --radius: 22px;
+    --brand: #6f5aff;
+    --navigation-height: 75px;
+}
+
+* {
+    box-sizing: border-box;
+}
